@@ -1,0 +1,155 @@
+/* =========================
+   GLOBAL
+========================= */
+body {
+  margin: 0;
+  background: #070707;
+  color: #eaeaea;
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  color: crimson;
+  font-size: 42px;
+  letter-spacing: 2px;
+}
+
+/* =========================
+   BOTS
+========================= */
+.bots {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.bot {
+  background: #0f0f0f;
+  border: 1px solid #400;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.bot img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.bot a {
+  margin-top: 10px;
+  display: inline-block;
+  text-decoration: none;
+}
+
+/* =========================
+   BOTÃO PROVAS DE PANELEIRO
+========================= */
+.btn-provas {
+  background-color: #1c1c1c;   
+  color: #ff2e63;              
+  border: 2px solid #ff2e63;  
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;              
+  align-items: center;       
+  gap: 10px;                  
+}
+
+.btn-provas:hover {
+  background-color: #ff2e63;  
+  color: #1c1c1c;             
+  transform: scale(1.05);     
+}
+
+.btn-icon {
+  width: 24px;  
+  height: 24px;
+}
+
+/* =========================
+   BOTÃO LINK (TikTok)
+========================= */
+.btn-link {
+  background-color: #1c1c1c;
+  color: #ff2e63;
+  border: 2px solid #ff2e63;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-link:hover {
+  background-color: #ff2e63;
+  color: #1c1c1c;
+  transform: scale(1.05);
+}
+
+/* =========================
+   PROVAS
+========================= */
+.provas {
+  max-width: 900px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+
+.prova {
+  background: #0f0f0f;
+  border: 1px solid #400;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+.prova img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.prova p {
+  color: #eaeaea;
+  font-size: 14px;
+}
+
+/* =========================
+   VÍDEO TUTORIAL
+========================= */
+.video-tutorial {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.video-tutorial h2 {
+  color: crimson;
+  margin-bottom: 20px;
+}
+
+.video-tutorial video {
+  max-width: 100%;
+  border-radius: 8px;
+  border: 2px solid #400;
+}
